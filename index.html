@@ -13,19 +13,36 @@
         <header class="header">
             <h1>Typing Master</h1>
             <div class="settings">
+                <!-- Subject Selection -->
+                <div class="setting-group">
+                    <span>Subject:</span>
+                    <select id="subject-select" class="dropdown">
+                        <option value="english">English</option>
+                        <option value="history">History</option>
+                        <option value="sociology">Sociology</option>
+                        <option value="science">Science</option>
+                        <option value="maths">Maths</option>
+                        <option value="mix" selected>Mix</option>
+                    </select>
+                </div>
+
                 <!-- Difficulty Selection -->
                 <div class="setting-group">
                     <span>Level:</span>
-                    <button class="diff-btn active" data-difficulty="easy">Easy</button>
-                    <button class="diff-btn" data-difficulty="medium">Med</button>
-                    <button class="diff-btn" data-difficulty="hard">Hard</button>
+                    <div class="btn-group">
+                        <button class="diff-btn active" data-difficulty="easy">Easy</button>
+                        <button class="diff-btn" data-difficulty="medium">Med</button>
+                        <button class="diff-btn" data-difficulty="hard">Hard</button>
+                    </div>
                 </div>
                 
                 <!-- Time Selection -->
                 <div class="setting-group">
                     <span>Time:</span>
-                    <button class="time-btn active" data-time="30">30s</button>
-                    <button class="time-btn" data-time="60">60s</button>
+                    <div class="btn-group">
+                        <button class="time-btn active" data-time="30">30s</button>
+                        <button class="time-btn" data-time="60">60s</button>
+                    </div>
                 </div>
             </div>
         </header>
