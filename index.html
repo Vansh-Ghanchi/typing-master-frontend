@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Typing Master</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header & Settings -->
+        <header class="header">
+            <h1>Typing Master</h1>
+            <div class="settings">
+                <!-- Difficulty Selection -->
+                <div class="setting-group">
+                    <span>Level:</span>
+                    <button class="diff-btn active" data-difficulty="easy">Easy</button>
+                    <button class="diff-btn" data-difficulty="medium">Med</button>
+                    <button class="diff-btn" data-difficulty="hard">Hard</button>
+                </div>
+                
+                <!-- Time Selection -->
+                <div class="setting-group">
+                    <span>Time:</span>
+                    <button class="time-btn active" data-time="30">30s</button>
+                    <button class="time-btn" data-time="60">60s</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Typing Area -->
+        <main class="test-area">
+            <!-- Live stats row -->
+            <div class="stats">
+                <div class="stat-box">Time Left: <span id="time-left">30</span>s</div>
+                <div class="stat-box">WPM: <span id="wpm">0</span></div>
+                <div class="stat-box">Accuracy: <span id="accuracy">100</span>%</div>
+                <div class="stat-box">Errors: <span id="errors">0</span></div>
+            </div>
+
+            <!-- The text paragraph where characters are displayed -->
+            <div class="text-display" id="text-display">
+                <!-- Text will be injected here by JavaScript -->
+            </div>
+
+            <!-- Hidden input to capture user typing reliably on all devices -->
+            <input type="text" id="hidden-input" class="hidden-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" autofocus>
+
+            <button id="restart-btn" class="primary-btn">Restart Test</button>
+        </main>
+
+        <!-- Final Results Screen (Hidden by default) -->
+        <div id="results-screen" class="results-screen hidden">
+            <h2>Test Complete!</h2>
+            <div class="results-stats">
+                <div class="result-box">
+                    <h3>Final WPM</h3>
+                    <p id="final-wpm">0</p>
+                </div>
+                <div class="result-box">
+                    <h3>Accuracy</h3>
+                    <p id="final-accuracy">0%</p>
+                </div>
+                <div class="result-box">
+                    <h3>Total Errors</h3>
+                    <p id="final-errors">0</p>
+                </div>
+            </div>
+            <button id="try-again-btn" class="primary-btn">Try Again</button>
+        </div>
+    </div>
+
+    <!-- Link to the external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
